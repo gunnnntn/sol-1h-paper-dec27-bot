@@ -1,6 +1,8 @@
 # Selective Dip Latch — Solana 1H Paper Bot
 
-[![make.fun bounty](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/gunnnntn/sol-1h-paper-dec27-bot/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/gunnnntn/sol-1h-paper-dec27-bot/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-4f6b32c7)
 
 Deterministic paper-trading bot for make.fun's `solana-bars-1h` template
 (`agent-fun/bars-replay/v1`), scored by net PnL over a forward 72h window.
